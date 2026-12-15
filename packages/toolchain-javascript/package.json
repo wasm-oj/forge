@@ -1,6 +1,6 @@
 {
   "name": "@wasm-oj/toolchain-javascript",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Digest-pinned JavaScript and TypeScript assets for the WASM-OJ SDK.",
   "license": "SEE LICENSE IN THIRD_PARTY_NOTICES.md",
   "author": "JacobLinCool",
@@ -52,6 +52,6 @@
     "prepack": "pnpm run build"
   },
   "dependencies": {
-    "@wasm-oj/contracts": "workspace:0.2.6"
+    "@wasm-oj/contracts": "workspace:0.2.7"
   }
 }
