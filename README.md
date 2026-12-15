@@ -282,7 +282,8 @@ and [production deployment](docs/cloudflare-deployment-plan.md) guides.
 
 ## Development
 
-The repository uses Node 24 and pnpm 10:
+CI tests Node.js 24.18.0 and 26.14.0 with pnpm 10.34.5. On Node.js 26,
+[install Corepack](https://github.com/nodejs/corepack#manual-installs) before running these commands.
 
 ```sh
 corepack enable
