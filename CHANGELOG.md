@@ -4,7 +4,7 @@ All notable changes to WASM-OJ are recorded here. Releases follow
 [Semantic Versioning](https://semver.org/) and the contract/package versioning policy in
 [the versioning policy](docs/versioning.md).
 
-## 0.2.7 - 2026-12-15
+## 0.2.7 - 2026-12-16
 
 - Fixed installation on Node.js 26 with strict engine checks. The seven code packages now
   declare `>=24.18.0 <27`. CI runs on Node.js 24.18.0 and 26.14.0.
