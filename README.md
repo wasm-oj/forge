@@ -282,7 +282,8 @@ and [production deployment](docs/cloudflare-deployment-plan.md) guides.
 
 ## Development
 
-The repository supports Node 24 and 26 with pnpm 10. Node 25 and later no longer bundle Corepack; on Node 26 run `npm install -g corepack` first:
+CI tests Node.js 24.18.0 and 26.14.0 with pnpm 10.34.5. On Node.js 26,
+[install Corepack](https://github.com/nodejs/corepack#manual-installs) before running these commands.
 
 ```sh
 corepack enable
