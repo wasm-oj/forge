@@ -60,8 +60,10 @@ Toolchains are separate asset packages:
 - `@wasm-oj/toolchain-javascript`
 - `@wasm-oj/toolchain-java`
 
-Increment only the package whose descriptor or asset bytes changed, plus its exact root workspace
-dependency spec, and refresh the lockfile. Regenerate its contract-2 manifest and pinned digests,
+Increment only packages whose descriptor, asset bytes, or npm installation requirements changed.
+For an installation fix such as a corrected Node.js engine range, bump the npm patch version and
+keep the compiler version and asset digests unchanged. Update each affected root workspace
+dependency spec and refresh the lockfile. Regenerate its contract-2 manifest and pinned digests,
 run its existing toolchain verification, then invoke the “Release one npm toolchain package”
 workflow with the exact package and version. The workflow builds and packs only that package before
 trusted publishing. The package semver and descriptor's compiler/toolchain version are independent

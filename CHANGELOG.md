@@ -4,6 +4,14 @@ All notable changes to WASM-OJ are recorded here. Releases follow
 [Semantic Versioning](https://semver.org/) and the contract/package versioning policy in
 [the versioning policy](docs/versioning.md).
 
+## 0.2.7 - 2026-12-16
+
+- Fixed installation on Node.js 26 with strict engine checks. The seven code packages now
+  declare `>=24.18.0 <27`. CI runs on Node.js 24.18.0 and 26.14.0.
+- If you install toolchains, update each `@wasm-oj/toolchain-*` dependency to 0.2.1 as well.
+  These packages use the same Node.js range and depend on `@wasm-oj/contracts@0.2.7`.
+  Compiler versions, asset digests and the WASM-OJ contract are unchanged.
+
 ## 0.2.6 - 2026-11-01
 
 - Added an optional `stackSizeBytes` C/C++ compile setting for browser and server hosts.
